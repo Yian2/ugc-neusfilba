@@ -34,6 +34,9 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"Person","@id":"https://ugc.neusfilba.com/#neus","name":"Neus Filbà Gallego","alternateName":"Neus Filbà","url":"https://ugc.neusfilba.com/","image":"https://ugc.neusfilba.com/assets/img/neus.webp","email":"mailto:ugc@neusfilba.com","jobTitle":"Creadora de contenido UGC","description":"Creadora de contenido UGC especializada en apps, software para empresas e inteligencia artificial. Ingeniera multimedia (Data e IoT) y programadora full stack que desarrolla proyectos con IA.","alumniOf":{"@type":"CollegeOrUniversity","name":"Universitat de Vic – Universitat Central de Catalunya"},"address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"},"knowsLanguage":["es","ca","en"],"knowsAbout":["Contenido UGC","Anuncios de apps","Demos de software","SaaS","Inteligencia artificial","Edición de vídeo","Desarrollo full stack","Ingeniería multimedia","IoT"],"sameAs":["https://neusfilba.com/","https://www.linkedin.com/in/neus-filba-gallego","https://github.com/Yian2"]},
 {"@type":"ProfessionalService","@id":"https://ugc.neusfilba.com/#servicio","name":"Neus Filbà UGC","url":"https://ugc.neusfilba.com/","email":"ugc@neusfilba.com","image":"https://ugc.neusfilba.com/assets/img/neus.webp","founder":{"@id":"https://ugc.neusfilba.com/#neus"},"areaServed":["ES","Worldwide"],"availableLanguage":["es","ca","en"],"serviceType":["Vídeos UGC","Anuncios UGC para apps","Demos de software","Contenido UGC sobre inteligencia artificial","Packs UGC por volumen","Unboxing","Vídeos con pantalla verde","Voz en off"],"description":"Vídeos UGC verticales 9:16 en español, catalán e inglés para apps, software y herramientas de IA, listos para TikTok, Instagram Reels y anuncios. También packs por volumen."},
+{"@type": "VideoObject", "name": "Anuncio UGC de Notion · app de productividad", "description": "Anuncio UGC en español de Notion: cómo organizar agenda, tareas, notas y apuntes en una sola app de productividad.", "thumbnailUrl": "https://ugc.neusfilba.com/assets/video/notion.webp", "contentUrl": "https://ugc.neusfilba.com/assets/video/notion.mp4", "uploadDate": "2026-12-23", "duration": "PT32S", "inLanguage": "es", "creator": {"@id": "https://ugc.neusfilba.com/#neus"}},
+{"@type": "VideoObject", "name": "Anuncio UGC de Calendly · ahorra horas", "description": "Anuncio UGC en español de Calendly para profesionales y autónomos: agendar reuniones con clientes de otros países sin correos ni líos de zonas horarias.", "thumbnailUrl": "https://ugc.neusfilba.com/assets/video/calendly-ahorra-horas.webp", "contentUrl": "https://ugc.neusfilba.com/assets/video/calendly-ahorra-horas.mp4", "uploadDate": "2026-12-23", "duration": "PT35S", "inLanguage": "es", "creator": {"@id": "https://ugc.neusfilba.com/#neus"}},
+{"@type": "VideoObject", "name": "Vídeo UGC de Calendly · 3 errores con las reuniones", "description": "Vídeo UGC en español de Calendly: tres errores al organizar reuniones y cómo una agenda online los soluciona.", "thumbnailUrl": "https://ugc.neusfilba.com/assets/video/calendly-3-errores.webp", "contentUrl": "https://ugc.neusfilba.com/assets/video/calendly-3-errores.mp4", "uploadDate": "2026-12-23", "duration": "PT34S", "inLanguage": "es", "creator": {"@id": "https://ugc.neusfilba.com/#neus"}},
 {"@type":"WebSite","@id":"https://ugc.neusfilba.com/#web","url":"https://ugc.neusfilba.com/","name":"Neus Filbà UGC","inLanguage":["es","ca","en"],"publisher":{"@id":"https://ugc.neusfilba.com/#neus"}},
 {"@type":"FAQPage","@id":"https://ugc.neusfilba.com/#faq","mainEntity":[
 {"@type":"Question","name":"¿Qué es el contenido UGC?","acceptedAnswer":{"@type":"Answer","text":"UGC (User Generated Content) son vídeos grabados por una creadora con estilo natural, como si los hiciera una usuaria real. Las marcas los usan en redes sociales y en anuncios porque generan más confianza que un anuncio tradicional."}},
@@ -159,18 +162,26 @@ section{padding:clamp(56px,9vw,120px) var(--gut)}
 .niche-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:22px}
 .niche-head h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.4vw,40px);letter-spacing:-.01em}
 .niche-head p{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px}
-@media(max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.item h4{font-size:15px}.item span{font-size:13px}.slot .soon{font-size:11px;top:8px;left:8px}}
-@media(min-width:1700px){.grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}}
-.slot{width:100%;padding:0;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line2);display:grid;place-items:center;position:relative;cursor:pointer}
-.slot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
-.slot .play{width:52px;height:52px;background:rgba(255,255,255,.12)}
-.slot .play::after{border-left-color:var(--soft);border-left-width:16px;border-top-width:10px;border-bottom-width:10px}
-.slot.has .play{background:rgba(255,255,255,.92)}
-.slot.has .play::after{border-left-color:#1d1a2b}
-.slot .soon{position:absolute;top:12px;left:12px;font-size:12.5px;color:var(--muted);border:1px solid var(--line2);border-radius:999px;padding:3px 10px}
-.item h4{margin:12px 0 0;font-size:16px;font-weight:500}
-.item span{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:20px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:16px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pair figure{margin:0}
+.pair figcaption{margin-top:8px;font-size:13.5px;color:var(--soft);text-align:center}
+.slot{width:100%;padding:0;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:var(--bg2);border:1px solid var(--line2);display:grid;place-items:center;position:relative;cursor:pointer}
+.slot video,.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.slot .play{width:52px;height:52px;background:rgba(255,255,255,.92)}
+.slot .play::after{border-left-color:#1d1a2b;border-left-width:16px;border-top-width:10px;border-bottom-width:10px}
+.info{padding:0 4px 4px}
+.info h4{margin:0;font-size:18px;font-weight:600;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.info h4 span{font-weight:400;color:var(--soft)}
+.info h4 small{margin-left:auto;color:var(--muted);font-weight:400;font-size:13px}
+.info p{color:var(--muted);font-size:15px;margin-top:8px}
+.kw{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.kw li{font-size:12.5px;color:var(--blue2);border:1px solid rgba(157,179,255,.3);border-radius:999px;padding:2px 9px}
+.grid.one{grid-template-columns:1fr}
+@media(min-width:900px){.grid.one .item{flex-direction:row;align-items:center;gap:32px}.grid.one .pair{flex:0 0 min(560px,50%)}.grid.one .info{flex:1;max-width:520px}.grid.one .info h4{font-size:24px}.grid.one .info p{font-size:16px}}
+.empty{color:var(--muted);border:1px dashed var(--line2);border-radius:18px;padding:22px;text-align:center}
+@media(max-width:560px){.item{padding:12px;border-radius:20px}.pair{gap:8px}}
 
 /* equipo */
 .gear{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
@@ -356,28 +367,18 @@ footer{padding:26px var(--gut);border-top:1px solid var(--line);color:var(--mute
     intro: { src: "assets/video/sobre-mi.mp4", poster: "assets/video/sobre-mi.webp" }
   };
 
+  /* Cada vídeo tiene dos versiones: "ed" (con edición) y "raw" (solo cortes). */
   const niches = [
     { id: "apps-tecnologia", name: "n1.name", text: "n1.text",
       videos: [
-        { title: "Calendly", format: "v.calendly", src: "assets/video/calendly-3-errores.mp4", poster: "assets/video/calendly-3-errores.webp" },
-        { title: "Notion", format: "v.notion", src: "assets/video/notion.mp4", poster: "assets/video/notion.webp" },
-        { title: "Booksy", format: "v.booksy", src: "", poster: "" },
-        { title: "Google Calendar", format: "v.calendar", src: "", poster: "" },
-        { title: "Google Keep", format: "v.keep", src: "", poster: "" },
-        { title: "DJI Mic Mini 2", format: "v.dji", src: "", poster: "" }
+        Object.assign({ id: "notion", title: "Notion", desc: "d.notion", kw: "k.notion", dur: "32 s" }, { ed: { src: "assets/video/notion.mp4", poster: "assets/video/notion.webp" }, raw: { src: "assets/video/notion-sin-edicion.mp4", poster: "assets/video/notion-sin-edicion.webp" } })
       ] },
     { id: "software-empresas", name: "n2.name", text: "n2.text",
       videos: [
-        { title: "v.s1t", format: "v.s1f", src: "", poster: "" },
-        { title: "v.s2t", format: "v.s2f", src: "", poster: "" },
-        { title: "v.s3t", format: "v.s3f", src: "", poster: "" }
+        Object.assign({ id: "calendly-ahorra-horas", title: "Calendly", sub: "s.ahorra", desc: "d.ahorra", kw: "k.ahorra", dur: "35 s" }, { ed: { src: "assets/video/calendly-ahorra-horas.mp4", poster: "assets/video/calendly-ahorra-horas.webp" }, raw: { src: "assets/video/calendly-ahorra-horas-sin-edicion.mp4", poster: "assets/video/calendly-ahorra-horas-sin-edicion.webp" } }),
+        Object.assign({ id: "calendly-3-errores", title: "Calendly", sub: "s.errores", desc: "d.errores", kw: "k.errores", dur: "34 s" }, { ed: { src: "assets/video/calendly-3-errores.mp4", poster: "assets/video/calendly-3-errores.webp" }, raw: { src: "assets/video/calendly-3-errores-sin-edicion.mp4", poster: "assets/video/calendly-3-errores-sin-edicion.webp" } })
       ] },
-    { id: "inteligencia-artificial", name: "n3.name", text: "n3.text",
-      videos: [
-        { title: "v.a1t", format: "v.a1f", src: "", poster: "" },
-        { title: "v.a2t", format: "v.a2f", src: "", poster: "" },
-        { title: "v.a3t", format: "v.a3f", src: "", poster: "" }
-      ] }
+    { id: "inteligencia-artificial", name: "n3.name", text: "n3.text", videos: [] }
   ];
 
   /* Textos en los tres idiomas */
@@ -399,6 +400,14 @@ footer{padding:26px var(--gut);border-top:1px solid var(--line);color:var(--mute
       "how.3k": "Nichos", "how.3v": "Apps y tecnología, software para empresas e IA",
       "how.4k": "Idiomas", "how.4v": "Español, catalán e inglés",
       "how.5k": "Además", "how.5v": "Packs por volumen: más vídeos a menor precio por vídeo",
+      "lab.ed": "Con edición", "lab.raw": "Solo cortes", "soon.niche": "Nuevos vídeos muy pronto.", "count.soon": "Próximamente",
+      "s.ahorra": "Ahorra horas", "s.errores": "3 errores con las reuniones",
+      "d.notion": "Anuncio UGC de Notion: cómo organizar agenda, tareas, notas y apuntes en una sola app de productividad.",
+      "k.notion": "UGC Notion|app de productividad|organización|estudiantes|anuncio para TikTok",
+      "d.ahorra": "Anuncio UGC de Calendly para profesionales: deja de cuadrar reuniones por correo y agenda con clientes de otros países sin líos de horarios.",
+      "k.ahorra": "UGC Calendly|software para empresas|agendar reuniones|autónomos|zonas horarias|SaaS",
+      "d.errores": "Vídeo UGC de Calendly en formato lista: tres errores al organizar reuniones y cómo una agenda online los soluciona.",
+      "k.errores": "UGC Calendly|agenda online|reuniones|productividad|SaaS B2B|anuncio para Reels",
       "index.h2": "Índice", "videos.h2": "Vídeos", "count": "vídeos", "soon": "Próximamente", "soon.big": "Muy pronto",
       "soon.text": "Estoy preparando este vídeo.",
       "n1.name": "Apps y tecnología", "n1.text": "Anuncios de apps, demos de pantalla y gadgets.",
@@ -435,6 +444,14 @@ footer{padding:26px var(--gut);border-top:1px solid var(--line);color:var(--mute
       "how.3k": "Nínxols", "how.3v": "Apps i tecnologia, software per a empreses i IA",
       "how.4k": "Idiomes", "how.4v": "Castellà, català i anglès",
       "how.5k": "A més", "how.5v": "Packs per volum: més vídeos a menys preu per vídeo",
+      "lab.ed": "Amb edició", "lab.raw": "Només talls", "soon.niche": "Nous vídeos molt aviat.", "count.soon": "Properament",
+      "s.ahorra": "Estalvia hores", "s.errores": "3 errors amb les reunions",
+      "d.notion": "Anunci UGC de Notion: com organitzar agenda, tasques, notes i apunts en una sola app de productivitat.",
+      "k.notion": "UGC Notion|app de productivitat|organització|estudiants|anunci per a TikTok",
+      "d.ahorra": "Anunci UGC de Calendly per a professionals: deixa de quadrar reunions per correu i agenda amb clients d'altres països sense embolics d'horaris.",
+      "k.ahorra": "UGC Calendly|software per a empreses|agendar reunions|autònoms|zones horàries|SaaS",
+      "d.errores": "Vídeo UGC de Calendly en format llista: tres errors en organitzar reunions i com una agenda en línia els soluciona.",
+      "k.errores": "UGC Calendly|agenda en línia|reunions|productivitat|SaaS B2B|anunci per a Reels",
       "index.h2": "Índex", "videos.h2": "Vídeos", "count": "vídeos", "soon": "Properament", "soon.big": "Molt aviat",
       "soon.text": "Estic preparant aquest vídeo.",
       "n1.name": "Apps i tecnologia", "n1.text": "Anuncis d'apps, demos de pantalla i gadgets.",
@@ -471,6 +488,14 @@ footer{padding:26px var(--gut);border-top:1px solid var(--line);color:var(--mute
       "how.3k": "Niches", "how.3v": "Apps and tech, business software and AI",
       "how.4k": "Languages", "how.4v": "Spanish, Catalan and English",
       "how.5k": "Also", "how.5v": "Volume packs: more videos at a lower price per video",
+      "lab.ed": "Edited", "lab.raw": "Cuts only", "soon.niche": "New videos coming soon.", "count.soon": "Coming soon",
+      "s.ahorra": "Save hours", "s.errores": "3 meeting mistakes",
+      "d.notion": "Notion UGC ad: how to organise your calendar, tasks, notes and study notes in one productivity app.",
+      "k.notion": "Notion UGC|productivity app|organisation|students|TikTok ad",
+      "d.ahorra": "Calendly UGC ad for professionals: stop scheduling meetings over email and book clients in other countries without time zone mix-ups.",
+      "k.ahorra": "Calendly UGC|business software|meeting scheduling|freelancers|time zones|SaaS",
+      "d.errores": "Calendly UGC video in list format: three mistakes when organising meetings and how an online scheduler fixes them.",
+      "k.errores": "Calendly UGC|online scheduling|meetings|productivity|B2B SaaS|Reels ad",
       "index.h2": "Index", "videos.h2": "Videos", "count": "videos", "soon": "Coming soon", "soon.big": "Coming soon",
       "soon.text": "I'm working on this video.",
       "n1.name": "Apps and tech", "n1.text": "App ads, screen demos and gadgets.",
@@ -497,7 +522,7 @@ footer{padding:26px var(--gut);border-top:1px solid var(--line);color:var(--mute
   let lang = "es";
   const t = k => T[lang][k] ?? T.es[k] ?? k;
   const all = {};
-  niches.forEach(n => n.videos.forEach((v, i) => all[n.id + "-" + i] = v));
+  niches.forEach(n => n.videos.forEach(v => { all[v.id + "-ed"] = v.ed; all[v.id + "-raw"] = v.raw; }));
   Object.assign(all, special);
 
   const posterAttr = v => v.poster ? ` poster="${esc(v.poster)}"` : "";
@@ -507,11 +532,16 @@ footer{padding:26px var(--gut);border-top:1px solid var(--line);color:var(--mute
 
   function render() {
     document.getElementById("toc").innerHTML = niches.map(n =>
-      `<li><a href="#${n.id}"><div><strong>${esc(t(n.name))}</strong><p>${esc(t(n.text))}</p></div><span>${n.videos.length} ${esc(t("count"))}</span></a></li>`
+      `<li><a href="#${n.id}"><div><strong>${esc(t(n.name))}</strong><p>${esc(t(n.text))}</p></div><span>${n.videos.length ? n.videos.length + " " + esc(t("count")) : esc(t("count.soon"))}</span></a></li>`
     ).join("");
+    const slot = (v, key, lab) => `<figure><button type="button" class="slot has" data-video="${key}" aria-label="${esc(lab)}">${thumb(v)}</button><figcaption>${esc(lab)}</figcaption></figure>`;
     document.getElementById("niches").innerHTML = niches.map(n =>
       `<div class="niche" id="${n.id}"><div class="niche-head"><h3>${esc(t(n.name))}</h3><p>${esc(t(n.text))}</p></div>
-       <div class="grid">${n.videos.map((v, i) => `<article class="item"><button type="button" class="slot${v.src ? " has" : ""}" data-video="${n.id}-${i}" aria-label="${esc(t(v.title))}">${thumb(v)}</button><h4>${esc(t(v.title))}</h4><span>${esc(t(v.format))}</span></article>`).join("")}</div></div>`
+       ${n.videos.length ? `<div class="grid${n.videos.length === 1 ? " one" : ""}">${n.videos.map(v => `<article class="item" id="video-${v.id}">
+         <div class="pair">${slot(v.ed, v.id + "-ed", t("lab.ed"))}${slot(v.raw, v.id + "-raw", t("lab.raw"))}</div>
+         <div class="info"><h4>${esc(v.title)}${v.sub ? ` · <span>${esc(t(v.sub))}</span>` : ""}<small>${esc(v.dur)}</small></h4>
+         <p>${esc(t(v.desc))}</p><ul class="kw">${t(v.kw).split("|").map(k => `<li>${esc(k)}</li>`).join("")}</ul></div></article>`).join("")}</div>`
+       : `<p class="empty">${esc(t("soon.niche"))}</p>`}</div>`
     ).join("");
     for (const [k, id] of [["hero", "hero-video"], ["intro", "intro-video"]]) {
       const v = special[k], el = document.getElementById(id);
