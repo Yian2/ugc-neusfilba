@@ -37,6 +37,7 @@
 {"@type": "VideoObject", "name": "Anuncio UGC de Notion · app de productividad", "description": "Anuncio UGC en español de Notion: cómo organizar agenda, tareas, notas y apuntes en una sola app de productividad.", "thumbnailUrl": "https://ugc.neusfilba.com/assets/video/notion.webp", "contentUrl": "https://ugc.neusfilba.com/assets/video/notion.mp4", "uploadDate": "2026-12-23", "duration": "PT32S", "inLanguage": "es", "creator": {"@id": "https://ugc.neusfilba.com/#neus"}},
 {"@type": "VideoObject", "name": "Anuncio UGC de Calendly · ahorra horas", "description": "Anuncio UGC en español de Calendly para profesionales y autónomos: agendar reuniones con clientes de otros países sin correos ni líos de zonas horarias.", "thumbnailUrl": "https://ugc.neusfilba.com/assets/video/calendly-ahorra-horas.webp", "contentUrl": "https://ugc.neusfilba.com/assets/video/calendly-ahorra-horas.mp4", "uploadDate": "2026-12-23", "duration": "PT35S", "inLanguage": "es", "creator": {"@id": "https://ugc.neusfilba.com/#neus"}},
 {"@type": "VideoObject", "name": "Vídeo UGC de Calendly · 3 errores con las reuniones", "description": "Vídeo UGC en español de Calendly: tres errores al organizar reuniones y cómo una agenda online los soluciona.", "thumbnailUrl": "https://ugc.neusfilba.com/assets/video/calendly-3-errores.webp", "contentUrl": "https://ugc.neusfilba.com/assets/video/calendly-3-errores.mp4", "uploadDate": "2026-12-23", "duration": "PT34S", "inLanguage": "es", "creator": {"@id": "https://ugc.neusfilba.com/#neus"}},
+{"@type": "VideoObject", "name": "Anuncio UGC de Trello · trabajo en grupo", "description": "Anuncio UGC en español de Trello en formato diálogo: un trabajo en grupo a última hora y cómo un tablero de tareas reparte quién hace qué.", "thumbnailUrl": "https://ugc.neusfilba.com/assets/video/trello.webp", "contentUrl": "https://ugc.neusfilba.com/assets/video/trello.mp4", "uploadDate": "2026-12-26", "duration": "PT51S", "inLanguage": "es", "creator": {"@id": "https://ugc.neusfilba.com/#neus"}},
 {"@type":"WebSite","@id":"https://ugc.neusfilba.com/#web","url":"https://ugc.neusfilba.com/","name":"Neus Filbà UGC","inLanguage":["es","ca","en"],"publisher":{"@id":"https://ugc.neusfilba.com/#neus"}},
 {"@type":"FAQPage","@id":"https://ugc.neusfilba.com/#faq","mainEntity":[
 {"@type":"Question","name":"¿Qué es el contenido UGC?","acceptedAnswer":{"@type":"Answer","text":"UGC (User Generated Content) son vídeos grabados por una creadora con estilo natural, como si los hiciera una usuaria real. Las marcas los usan en redes sociales y en anuncios porque generan más confianza que un anuncio tradicional."}},
@@ -373,7 +374,8 @@ footer{padding:26px var(--gut);border-top:1px solid var(--line);color:var(--mute
   const niches = [
     { id: "apps-tecnologia", name: "n1.name", text: "n1.text",
       videos: [
-        Object.assign({ id: "notion", title: "Notion", desc: "d.notion", kw: "k.notion", dur: "32 s" }, { ed: { src: "assets/video/notion.mp4", poster: "assets/video/notion.webp" }, raw: { src: "assets/video/notion-sin-edicion.mp4", poster: "assets/video/notion-sin-edicion.webp" } })
+        Object.assign({ id: "notion", title: "Notion", desc: "d.notion", kw: "k.notion", dur: "32 s" }, { ed: { src: "assets/video/notion.mp4", poster: "assets/video/notion.webp" }, raw: { src: "assets/video/notion-sin-edicion.mp4", poster: "assets/video/notion-sin-edicion.webp" } }),
+        Object.assign({ id: "trello", title: "Trello", sub: "s.trello", desc: "d.trello", kw: "k.trello", dur: "51 s" }, { ed: { src: "assets/video/trello.mp4", poster: "assets/video/trello.webp" }, raw: { src: "assets/video/trello-sin-edicion.mp4", poster: "assets/video/trello-sin-edicion.webp" } })
       ] },
     { id: "software-empresas", name: "n2.name", text: "n2.text",
       videos: [
@@ -403,6 +405,7 @@ footer{padding:26px var(--gut);border-top:1px solid var(--line);color:var(--mute
       "how.4k": "Idiomas", "how.4v": "Español, catalán e inglés",
       "how.5k": "Además", "how.5v": "Packs por volumen: más vídeos a menor precio por vídeo",
       "lab.ed": "Con edición", "lab.raw": "Solo cortes", "soon.niche": "Nuevos vídeos muy pronto.", "count.soon": "Próximamente",
+      "s.trello": "Trabajo en grupo", "d.trello": "Anuncio UGC de Trello en formato diálogo: un trabajo en grupo a última hora y cómo un tablero de tareas reparte quién hace qué.", "k.trello": "UGC Trello|gestión de tareas|trabajo en equipo|estudiantes|formato diálogo|anuncio para TikTok",
       "s.ahorra": "Ahorra horas", "s.errores": "3 errores con las reuniones",
       "d.notion": "Anuncio UGC de Notion: cómo organizar agenda, tareas, notas y apuntes en una sola app de productividad.",
       "k.notion": "UGC Notion|app de productividad|organización|estudiantes|anuncio para TikTok",
@@ -447,6 +450,7 @@ footer{padding:26px var(--gut);border-top:1px solid var(--line);color:var(--mute
       "how.4k": "Idiomes", "how.4v": "Castellà, català i anglès",
       "how.5k": "A més", "how.5v": "Packs per volum: més vídeos a menys preu per vídeo",
       "lab.ed": "Amb edició", "lab.raw": "Només talls", "soon.niche": "Nous vídeos molt aviat.", "count.soon": "Properament",
+      "s.trello": "Treball en grup", "d.trello": "Anunci UGC de Trello en format diàleg: un treball en grup a última hora i com un tauler de tasques reparteix qui fa què.", "k.trello": "UGC Trello|gestió de tasques|treball en equip|estudiants|format diàleg|anunci per a TikTok",
       "s.ahorra": "Estalvia hores", "s.errores": "3 errors amb les reunions",
       "d.notion": "Anunci UGC de Notion: com organitzar agenda, tasques, notes i apunts en una sola app de productivitat.",
       "k.notion": "UGC Notion|app de productivitat|organització|estudiants|anunci per a TikTok",
@@ -491,6 +495,7 @@ footer{padding:26px var(--gut);border-top:1px solid var(--line);color:var(--mute
       "how.4k": "Languages", "how.4v": "Spanish, Catalan and English",
       "how.5k": "Also", "how.5v": "Volume packs: more videos at a lower price per video",
       "lab.ed": "Edited", "lab.raw": "Cuts only", "soon.niche": "New videos coming soon.", "count.soon": "Coming soon",
+      "s.trello": "Group project", "d.trello": "Trello UGC ad in dialogue format: a last-minute group project and how a task board splits who does what.", "k.trello": "Trello UGC|task management|teamwork|students|dialogue format|TikTok ad",
       "s.ahorra": "Save hours", "s.errores": "3 meeting mistakes",
       "d.notion": "Notion UGC ad: how to organise your calendar, tasks, notes and study notes in one productivity app.",
       "k.notion": "Notion UGC|productivity app|organisation|students|TikTok ad",
